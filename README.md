@@ -29,8 +29,3 @@ npm run build    # production build in dist/
 ```
 
 Built with React, TypeScript, Vite, Tailwind CSS, Motion and Zustand.
-
-## Deploying
-
-`.github/workflows/deploy.yml` builds and publishes `dist/` to GitHub Pages on every push to `main`.
-In the repository settings, set **Pages → Source** to **GitHub Actions**.
